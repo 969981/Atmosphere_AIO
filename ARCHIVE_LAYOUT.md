@@ -1,17 +1,17 @@
 # rumla stable: original 7z layout audit
 
-- Upstream: https://github.com/rumla3434/Atmosphere-Stable/releases/tag/1.12.2
-- Release tag: `1.12.2`
-- Original asset: `AMS1.12.2-Stable-v261112.7z`
-- Verified bytes: 42,586,651
-- Verified SHA256: `55a9a927b1552584c603ca4756e40fc59e1c7d20d4a7635a4acf795e89ac1338`
+- Upstream: https://github.com/rumla3434/Atmosphere-Stable/releases/tag/1.12.3
+- Release tag: `1.12.3`
+- Original asset: `AMS1.12.3-Stable-v261211.7z`
+- Verified bytes: 42,589,345
+- Verified SHA256: `e4a8019799cfb7d8b63a413f0e62c58afab6951b298dcab1e25a467f82fa842d`
 - Archive items: 352 (files 352; folders 0)
 
 ## Top-level paths (entry count under each prefix)
 
 | Prefix | Entries |
 | --- | ---: |
-| `大气层1.12.2整合包系统稳定版--v261112` | 339 |
+| `大气层1.12.3整合包系统稳定版--v261211` | 339 |
 | `附常用教程和实用工具` | 11 |
 | `readme.jpg` | 1 |
 | `readme.txt` | 1 |
@@ -31,7 +31,7 @@
 | `.ovl` | 5 |
 | `.nsp` | 4 |
 | `.bso` | 2 |
-| `.2整合包系统稳定版--v261112` | 1 |
+| `.3整合包系统稳定版--v261211` | 1 |
 | `.flag` | 1 |
 | `.jpg` | 1 |
 | `.romfs` | 1 |
