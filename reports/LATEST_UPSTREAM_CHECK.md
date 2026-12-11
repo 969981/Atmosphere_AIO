@@ -2,7 +2,7 @@
 
 | Repository | Locked | Latest | Status |
 | --- | --- | --- | --- |
-| Atmosphere-NX/Atmosphere | 1.12.2 | 1.12.2 | same |
+| Atmosphere-NX/Atmosphere | 1.12.2 | 1.12.3 | 🆕 update |
 | CTCaer/hekate | v6.5.5 | v6.5.5 | same |
 | easyworld/hekate | v6.5.5 | v6.5.5 | same |
 | zdm65477730/nx-ovlloader | 1.0.7 | 1.0.7 | same |
@@ -20,7 +20,7 @@
 | J-D-K/JKSV | 12/02/2025 | 12/02/2025 | same |
 | impeeza/linkalho | v2.0.2 | v2.0.2 | same |
 | zdm65477730/NX-Activity-Log | v1.6.0 | v1.6.0 | same |
-| NaGaa95/sphaira | 1.0.9 | 1.1.2 | 🆕 update |
+| NaGaa95/sphaira | 1.0.9 | 1.1.3 | 🆕 update |
 | 3096/switch-time | 0.1.6 | 0.1.6 | same |
 | CaiMiao/Tencent-switcher-GUI | 0.1.1 | 0.1.1 | same |
 | mrdude2478/Tinwoo-Release | 1.0.28 | 1.0.28 | same |
@@ -33,5 +33,5 @@
 | sthetix/Warmboot-Extractor | 1.1.0 | 1.1.0 | same |
 | Craftyawesome/N-Xplorer | 0.7.1-crash-fix | 0.7.1-crash-fix | same |
 
-Changes detected: 1; failed lookups: 0.
+Changes detected: 2; failed lookups: 0.
 New versions are NOT silently substituted into a firmware bundle without a new locked profile and verification.
