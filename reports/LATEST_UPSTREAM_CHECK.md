@@ -3,7 +3,7 @@
 | Repository | Locked | Latest | Status |
 | --- | --- | --- | --- |
 | Atmosphere-NX/Atmosphere | 1.12.2 | 1.12.3 | 🆕 update |
-| CTCaer/hekate | v6.5.5 | v6.5.5 | same |
+| CTCaer/hekate | v6.5.5 | v6.5.6 | 🆕 update |
 | easyworld/hekate | v6.5.5 | v6.5.5 | same |
 | zdm65477730/nx-ovlloader | 1.0.7 | 1.0.7 | same |
 | zdm65477730/Ultrahand-Overlay | 2.5.4 | 2.5.4 | same |
@@ -33,5 +33,5 @@
 | sthetix/Warmboot-Extractor | 1.1.0 | 1.1.0 | same |
 | Craftyawesome/N-Xplorer | 0.7.1-crash-fix | 0.7.1-crash-fix | same |
 
-Changes detected: 2; failed lookups: 0.
+Changes detected: 3; failed lookups: 0.
 New versions are NOT silently substituted into a firmware bundle without a new locked profile and verification.
