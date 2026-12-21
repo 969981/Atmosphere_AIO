@@ -7,13 +7,13 @@ The original .7z is never accessed by this builder.
 | --- | ---: |
 | reference_files | 277 |
 | rebuilt_files | 103 |
-| byte_identical | 95 |
-| different_hash | 8 |
+| byte_identical | 93 |
+| different_hash | 10 |
 | missing_files | 174 |
 | extra_files | 0 |
-| exact_percent | 34.3 |
+| exact_percent | 33.57 |
 
-## Identical (95)
+## Identical (93)
 
 - atmosphere/config/override_config.ini
 - atmosphere/config/stratosphere.ini
@@ -96,8 +96,6 @@ The original .7z is never accessed by this builder.
 - switch/Awoo-Installer/Awoo-Installer.nro
 - switch/Checkpoint/Checkpoint.nro
 - switch/DBI/dbi.config
-- switch/DBI/translation.bin
-- switch/DBI/translation.bin.cn
 - switch/N-Xplorer.nro
 - switch/NX-Activity-Log/NX-Activity-Log.nro
 - switch/daybreak.nro
@@ -111,12 +109,14 @@ The original .7z is never accessed by this builder.
 - switch/tinwoo/tinwoo.nro
 - switch/wiliwili/wiliwili.nro
 
-## Different SHA256 (8)
+## Different SHA256 (10)
 
 - bootloader/hekate_ipl.ini
 - bootloader/payloads/fusee.bin
 - switch/.overlays/ovlmenu.ovl
 - switch/DBI/DBI.nro
+- switch/DBI/translation.bin
+- switch/DBI/translation.bin.cn
 - switch/DeepSea-Toolbox/DeepSeaToolbox.nro
 - switch/EdiZon/EdiZon.nro
 - switch/reboot_to_payload.nro

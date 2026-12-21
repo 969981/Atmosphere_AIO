@@ -134,7 +134,7 @@
     "repo": "rashevskyv/DBIPatcher",
     "tag": "921",
     "asset": "DBI.nro",
-    "sha256": "4c53bfb61b32f129abd5e1d1ac9c5e72533feef41017b8113c93286bd59b8932",
+    "sha256": "c600be16cc4835129ed28d441e2cfc56a5dbdbe208f2117c4254dd07a041a3ae",
     "size": 16637485,
     "integrated": 1,
     "result": "success"
@@ -144,8 +144,8 @@
     "repo": "rashevskyv/DBIPatcher",
     "tag": "921",
     "asset": "translation_en.bin",
-    "sha256": "fc449d83a027a9b496320d5420c8b459daa4f47508412256c0df9a90047adb93",
-    "size": 811612,
+    "sha256": "12f57ed60a531c04ba86f9386a25067e74cdde0893f07edfc384e1dc72f42c5e",
+    "size": 823940,
     "integrated": 1,
     "result": "success"
   },
@@ -154,8 +154,8 @@
     "repo": "rashevskyv/DBIPatcher",
     "tag": "921",
     "asset": "translation_zhcn.bin",
-    "sha256": "c16c2096c0bc5561992387a9c40aa96d7a15a7adc4db2b90d95974905ac26c2b",
-    "size": 794176,
+    "sha256": "2a0710e696ae72cc0f8fce211bab038628a3a8d413c50a26288b5ad4983ff98e",
+    "size": 806228,
     "integrated": 1,
     "result": "success"
   },
