@@ -2,16 +2,16 @@
 
 - Upstream: https://github.com/rumla3434/Atmosphere-Stable/releases/tag/1.12.3
 - Release tag: `1.12.3`
-- Original asset: `AMS1.12.3-Stable-v261214.7z`
-- Verified bytes: 42,642,332
-- Verified SHA256: `05d402d432da41d8b73191bd5ea99392694b51fdecfd2cd23bb75407d1dec549`
-- Archive items: 352 (files 352; folders 0)
+- Original asset: `AMS1.12.3-Stable-v261224.7z`
+- Verified bytes: 47,277,023
+- Verified SHA256: `dc2a5a1b347f2248f2b03abe00c25733d9191ff61cbbada738e7b08bb79485cc`
+- Archive items: 354 (files 354; folders 0)
 
 ## Top-level paths (entry count under each prefix)
 
 | Prefix | Entries |
 | --- | ---: |
-| `大气层1.12.3整合包系统稳定版--v261214` | 339 |
+| `大气层1.12.3整合包系统稳定版--v261224` | 341 |
 | `附常用教程和实用工具` | 11 |
 | `readme.jpg` | 1 |
 | `readme.txt` | 1 |
@@ -21,7 +21,7 @@
 | Extension | Files |
 | --- | ---: |
 | `.ips` | 155 |
-| `(none)` | 65 |
+| `(none)` | 66 |
 | `.bin` | 27 |
 | `.json` | 24 |
 | `.nro` | 20 |
@@ -31,7 +31,7 @@
 | `.ovl` | 5 |
 | `.nsp` | 4 |
 | `.bso` | 2 |
-| `.3整合包系统稳定版--v261214` | 1 |
+| `.3整合包系统稳定版--v261224` | 1 |
 | `.flag` | 1 |
 | `.jpg` | 1 |
 | `.romfs` | 1 |
@@ -39,6 +39,7 @@
 | `.kipm` | 1 |
 | `.en` | 1 |
 | `.pak` | 1 |
+| `.plugin` | 1 |
 | `.enc` | 1 |
 | `.config` | 1 |
 | `.cn` | 1 |
