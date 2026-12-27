@@ -190,7 +190,7 @@ download_file; check_result; move_to_switch_dir
 
 # ==================================================================
 APP_NAME="DBI"
-REPO="gzk47/DBI" MATCH_KEY="DBI" END_KEY="nro"
+REPO="gzk47/DBIPatcher" MATCH_KEY="zhcn" END_KEY="nro"
 # ==================================================================
 fetch_api; get_version
 download_file; check_result; move_to_switch_dir
@@ -464,6 +464,7 @@ cat > ./config/ultrahand/config.ini << ENDOFFILE
 [ultrahand]
 default_lang=zh-cn
 key_combo=L+DDOWN
+inline_packages=true
 ENDOFFILE
 if [ $? -ne 0 ]; then
     echo "Writing config.ini in ./config/ultrahand \033[31m❌\033[0m"
