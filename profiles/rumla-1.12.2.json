@@ -9,7 +9,8 @@
     "custom bootlogo and icon BMP files: upstream origin/licensing not mapped",
     "SX boot.dat/sdloader.enc: source not mapped",
     "hbmenu.nsp universal forwarder: trusted source not mapped",
-    "picofly toolbox: exact asset not mapped"
+    "picofly toolbox: exact asset not mapped",
+    "Tinwoo 1.0.28 upstream binary was removed; this independent rebuild uses the official pinned 1.0.29 ZIP. Its NRO differs from the original 1.12.2 reference; parity reports retain that difference."
   ],
   "components": [
     {
@@ -217,8 +218,9 @@
     {
       "id": "tinwoo",
       "repo": "mrdude2478/Tinwoo-Release",
-      "tag": "1.0.28",
+      "tag": "1.0.29",
       "asset": "Tinwoo-Installer.zip",
+      "sha256": "db5cbdd86377367fb74a710df1abbd5c4431361bdda39b213830838d419dd46b",
       "kind": "find",
       "match": "Tinwoo.nro",
       "dest": "switch/tinwoo/tinwoo.nro"
