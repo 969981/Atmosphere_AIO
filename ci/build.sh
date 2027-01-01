@@ -34,7 +34,50 @@ case "$AIO_PROJECT" in
     cd "$SOURCE_DIR"
     python -m pip install -r requirements.txt
     cd src
+    # Upstream ovl-sysmodules v1.5.4 switched from a raw .ovl to an NX ZIP.
+    # Adapt only the known legacy recipe; never substitute the alternate ounce package.
+    python - <<'PYRECIPE'
+import json
+from pathlib import Path
+p = Path("settings.json")
+settings = json.loads(p.read_text(encoding="utf-8"))
+module = settings["moduleList"]["ovlsysmodules"]
+if module["repo"] != "ppkantorski/ovl-sysmodules":
+    raise SystemExit("Unexpected ovl-sysmodules upstream; review the recipe")
+zip_pattern = r"^ovlSysmodules-nx\.zip$"
+old_pattern = r".*ovlSysmodules.*\.ovl"
+old_steps = [
+    {"name": "create_dir", "arguments": ["switch/.overlays"]},
+    {"name": "move", "arguments": ["ovlSysmodules.ovl", "switch/.overlays/ovlSysmodules.ovl"]},
+]
+if module["regex"] == [old_pattern] and module["steps"] == old_steps:
+    module["regex"].append(zip_pattern)
+    module["steps"].insert(0, {"name": "extract", "arguments": [zip_pattern]})
+    p.write_text(json.dumps(settings, indent=4, ensure_ascii=False) + "\n", encoding="utf-8")
+    print("Applied ovl-sysmodules NX ZIP compatibility to the pinned build checkout only")
+elif zip_pattern in module["regex"] and any(s.get("name") == "extract" for s in module["steps"]):
+    print("Pinned upstream already supports the NX ZIP")
+else:
+    raise SystemExit("Unexpected ovl-sysmodules recipe; refusing an unreviewed build change")
+PYRECIPE
     python ./start.py -gt="${GITHUB_TOKEN:-}"
+    # Validate the actual overlay in each active package which requires the module.
+    python - <<'PYVERIFY'
+import json
+from pathlib import Path
+from zipfile import ZipFile
+settings = json.loads(Path("settings.json").read_text(encoding="utf-8"))
+version = json.loads(Path("version.json").read_text(encoding="utf-8"))["releaseVersion"]
+for package in settings["packages"]:
+    if package["active"] and "ovlsysmodules" in package["modules"]:
+        asset = Path(f"ascent-{package['name']}_v{version}.zip")
+        with ZipFile(asset) as z:
+            entry = z.getinfo("switch/.overlays/ovlSysmodules.ovl")
+            if entry.file_size <= 0:
+                raise SystemExit(f"Empty ovl-sysmodules overlay in {asset}")
+        print(f"Verified ovl-sysmodules in {asset}")
+PYVERIFY
+    printf '%s\n' 'Ascent compatibility: use official ovlSysmodules-nx.zip or legacy raw overlay; verify overlay in all required packages.' > "$DIST_DIR/ASCENT-COMPATIBILITY.txt"
     shopt -s nullglob
     files=( ./*.zip )
     test "${#files[@]}" -gt 0 || { echo "Ascent produced no ZIP" >&2; exit 1; }
