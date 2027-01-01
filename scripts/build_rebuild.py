@@ -67,6 +67,9 @@ def fetch(item):
     path = work / item["asset"]
     if not path.is_file() or path.stat().st_size < 1:
         raise RuntimeError("Release asset not downloaded")
+    expected = item.get("sha256")
+    if expected and digest(path).lower() != expected.lower():
+        raise RuntimeError("Pinned source archive SHA256 mismatch")
     return path
 
 def open_safe_zip(path):
