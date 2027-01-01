@@ -134,7 +134,7 @@
     "repo": "rashevskyv/DBIPatcher",
     "tag": "921",
     "asset": "DBI.nro",
-    "sha256": "c600be16cc4835129ed28d441e2cfc56a5dbdbe208f2117c4254dd07a041a3ae",
+    "sha256": "c69e4fde1b26c7a1e520da31d3562ad5f10cf14af7ed29ee7f4adf5c838a2f85",
     "size": 16637485,
     "integrated": 1,
     "result": "success"
@@ -144,8 +144,8 @@
     "repo": "rashevskyv/DBIPatcher",
     "tag": "921",
     "asset": "translation_en.bin",
-    "sha256": "12f57ed60a531c04ba86f9386a25067e74cdde0893f07edfc384e1dc72f42c5e",
-    "size": 823940,
+    "sha256": "5a7ed89e65f817a3c50dafa7083b49547ee5ccbe42330b40e6d83661dc943fe5",
+    "size": 835196,
     "integrated": 1,
     "result": "success"
   },
@@ -154,8 +154,8 @@
     "repo": "rashevskyv/DBIPatcher",
     "tag": "921",
     "asset": "translation_zhcn.bin",
-    "sha256": "2a0710e696ae72cc0f8fce211bab038628a3a8d413c50a26288b5ad4983ff98e",
-    "size": 806228,
+    "sha256": "bbd1325c223f62ae4bb34379bf3764b42333c4ab645600b21458913f9a8a591f",
+    "size": 817232,
     "integrated": 1,
     "result": "success"
   },
@@ -252,10 +252,10 @@
   {
     "id": "tinwoo",
     "repo": "mrdude2478/Tinwoo-Release",
-    "tag": "1.0.28",
+    "tag": "1.0.29",
     "asset": "Tinwoo-Installer.zip",
-    "sha256": "8678877a9018a5f8b3b2a3db68016b2f890325c974c49c1078a584abe747e576",
-    "size": 6811401,
+    "sha256": "db5cbdd86377367fb74a710df1abbd5c4431361bdda39b213830838d419dd46b",
+    "size": 6994898,
     "integrated": 1,
     "result": "success"
   },

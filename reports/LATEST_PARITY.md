@@ -7,13 +7,13 @@ The original .7z is never accessed by this builder.
 | --- | ---: |
 | reference_files | 277 |
 | rebuilt_files | 103 |
-| byte_identical | 93 |
-| different_hash | 10 |
+| byte_identical | 92 |
+| different_hash | 11 |
 | missing_files | 174 |
 | extra_files | 0 |
-| exact_percent | 33.57 |
+| exact_percent | 33.21 |
 
-## Identical (93)
+## Identical (92)
 
 - atmosphere/config/override_config.ini
 - atmosphere/config/stratosphere.ini
@@ -106,10 +106,9 @@ The original .7z is never accessed by this builder.
 - switch/sphaira/sphaira.nro
 - switch/switch-time.nro
 - switch/sys-clk-manager.nro
-- switch/tinwoo/tinwoo.nro
 - switch/wiliwili/wiliwili.nro
 
-## Different SHA256 (10)
+## Different SHA256 (11)
 
 - bootloader/hekate_ipl.ini
 - bootloader/payloads/fusee.bin
@@ -121,6 +120,7 @@ The original .7z is never accessed by this builder.
 - switch/EdiZon/EdiZon.nro
 - switch/reboot_to_payload.nro
 - switch/tencent-switcher-gui.nro
+- switch/tinwoo/tinwoo.nro
 
 ## Missing (174)
 
@@ -314,5 +314,6 @@ The original .7z is never accessed by this builder.
 - SX boot.dat/sdloader.enc: source not mapped
 - hbmenu.nsp universal forwarder: trusted source not mapped
 - picofly toolbox: exact asset not mapped
+- Tinwoo 1.0.28 upstream binary was removed; this independent rebuild uses the official pinned 1.0.29 ZIP. Its NRO differs from the original 1.12.2 reference; parity reports retain that difference.
 
 Researched text configs applied: 46
